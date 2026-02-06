@@ -1,0 +1,10 @@
+C:\Users\305-3\Desktop\Турчанова ПР21\Prakt11_1_Turchanova\obj\Debug\Prakt11_1_Turchanova.csproj.AssemblyReference.cache
+C:\Users\305-3\Desktop\Турчанова ПР21\Prakt11_1_Turchanova\obj\Debug\Prakt11_1_Turchanova.Form1.resources
+C:\Users\305-3\Desktop\Турчанова ПР21\Prakt11_1_Turchanova\obj\Debug\Prakt11_1_Turchanova.Properties.Resources.resources
+C:\Users\305-3\Desktop\Турчанова ПР21\Prakt11_1_Turchanova\obj\Debug\Prakt11_1_Turchanova.csproj.GenerateResource.cache
+C:\Users\305-3\Desktop\Турчанова ПР21\Prakt11_1_Turchanova\obj\Debug\Prakt11_1_Turchanova.csproj.CoreCompileInputs.cache
+C:\Users\305-3\Desktop\Турчанова ПР21\Prakt11_1_Turchanova\bin\Debug\Prakt11_1_Turchanova.exe.config
+C:\Users\305-3\Desktop\Турчанова ПР21\Prakt11_1_Turchanova\bin\Debug\Prakt11_1_Turchanova.exe
+C:\Users\305-3\Desktop\Турчанова ПР21\Prakt11_1_Turchanova\bin\Debug\Prakt11_1_Turchanova.pdb
+C:\Users\305-3\Desktop\Турчанова ПР21\Prakt11_1_Turchanova\obj\Debug\Prakt11_1_Turchanova.exe
+C:\Users\305-3\Desktop\Турчанова ПР21\Prakt11_1_Turchanova\obj\Debug\Prakt11_1_Turchanova.pdb
